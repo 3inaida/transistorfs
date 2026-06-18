@@ -1,0 +1,14 @@
+*tmp*
+
+# Kernel module build artifacts
+*.o
+*.ko
+*.mod
+*.mod.c
+*.mod.o
+*.symvers
+Module.symvers
+modules.order
+.tmp_versions/
+.*.cmd
+.*.d
